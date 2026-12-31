@@ -1,0 +1,5 @@
+<resources>
+    <string name="author_credit">作者：故事予你</string>
+    <string name="app_name">锻造助手 · 逐帧版</string>
+    <string name="accessibility_desc">为锻刀判定提供模拟点击。仅核对活动窗口的应用包名，在指定游戏中显示辅助标记。自动模式只轻触右侧锤子，不操作卡牌。不会读取控件文字或上传画面。</string>
+</resources>
