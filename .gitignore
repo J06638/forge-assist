@@ -1,0 +1,13 @@
+build/
+frames/
+out/
+*.apk
+
+.local/
+work/
+outputs/
+__pycache__/
+*.p12
+*.jks
+local.properties
+.gradle/
